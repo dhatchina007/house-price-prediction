@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: global-land-valuation-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: GEOCODING_USER_AGENT
+        value: global-land-valuation-app/2.0
+      - key: BING_API_KEY
+        sync: false
+      - key: BING_ENDPOINT
+        value: https://api.bing.microsoft.com/v7.0/search
+
+  - type: web
+    name: global-land-valuation-ui
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    envVars:
+      - key: REACT_APP_BACKEND_URL
+        value: https://global-land-valuation-api.onrender.com/api

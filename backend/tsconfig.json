@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "rootDir": "src",
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "skipLibCheck": true
+  },
+  "exclude": [
+    "src/middleware/**/*",
+    "src/services/Bingsearchservices.ts",
+    "src/services/perdictiveservices.ts",
+    "src/validators/predictionvalidater.ts"
+  ]
+}

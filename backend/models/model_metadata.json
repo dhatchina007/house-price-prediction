@@ -1,0 +1,1137 @@
+{
+  "featureCount": 14,
+  "schema": {
+    "countries": [
+      "United States"
+    ],
+    "boroughs": [
+      "Bronx",
+      "Brooklyn",
+      "Manhattan",
+      "Queens",
+      "Staten Island"
+    ],
+    "zonings": [
+      "residential"
+    ]
+  },
+  "marketSummary": {
+    "ascot, united kingdom": {
+      "city": "ASCOT",
+      "region": "BRACKNELL FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 716250
+    },
+    "alresford, united kingdom": {
+      "city": "ALRESFORD",
+      "region": "EAST HAMPSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 695000
+    },
+    "guildford, united kingdom": {
+      "city": "GUILDFORD",
+      "region": "WAVERLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 807500
+    },
+    "leatherhead, united kingdom": {
+      "city": "LEATHERHEAD",
+      "region": "MOLE VALLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 625000
+    },
+    "petersfield, united kingdom": {
+      "city": "PETERSFIELD",
+      "region": "CHICHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 1620000
+    },
+    "caldicot, united kingdom": {
+      "city": "CALDICOT",
+      "region": "NEWPORT",
+      "country": "United Kingdom",
+      "medianSalePrice": 1600000
+    },
+    "ilkley, united kingdom": {
+      "city": "ILKLEY",
+      "region": "NORTH YORKSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1580000
+    },
+    "london, united kingdom": {
+      "city": "LONDON",
+      "region": "EALING",
+      "country": "United Kingdom",
+      "medianSalePrice": 537500
+    },
+    "luton, united kingdom": {
+      "city": "LUTON",
+      "region": "NORTH HERTFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1435000
+    },
+    "burford, united kingdom": {
+      "city": "BURFORD",
+      "region": "WEST OXFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 639000
+    },
+    "banstead, united kingdom": {
+      "city": "BANSTEAD",
+      "region": "REIGATE AND BANSTEAD",
+      "country": "United Kingdom",
+      "medianSalePrice": 615000
+    },
+    "welwyn, united kingdom": {
+      "city": "WELWYN",
+      "region": "WELWYN HATFIELD",
+      "country": "United Kingdom",
+      "medianSalePrice": 602500
+    },
+    "reigate, united kingdom": {
+      "city": "REIGATE",
+      "region": "REIGATE AND BANSTEAD",
+      "country": "United Kingdom",
+      "medianSalePrice": 603750
+    },
+    "horsham, united kingdom": {
+      "city": "HORSHAM",
+      "region": "WAVERLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 1310000
+    },
+    "billericay, united kingdom": {
+      "city": "BILLERICAY",
+      "region": "CHELMSFORD",
+      "country": "United Kingdom",
+      "medianSalePrice": 612500
+    },
+    "stamford, united kingdom": {
+      "city": "STAMFORD",
+      "region": "RUTLAND",
+      "country": "United Kingdom",
+      "medianSalePrice": 634000
+    },
+    "gerrards cross, united kingdom": {
+      "city": "GERRARDS CROSS",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1165000
+    },
+    "petworth, united kingdom": {
+      "city": "PETWORTH",
+      "region": "CHICHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 1135000
+    },
+    "surbiton, united kingdom": {
+      "city": "SURBITON",
+      "region": "ELMBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1125000
+    },
+    "tadworth, united kingdom": {
+      "city": "TADWORTH",
+      "region": "REIGATE AND BANSTEAD",
+      "country": "United Kingdom",
+      "medianSalePrice": 600000
+    },
+    "sutton, united kingdom": {
+      "city": "SUTTON",
+      "region": "EPSOM AND EWELL",
+      "country": "United Kingdom",
+      "medianSalePrice": 1110000
+    },
+    "beaconsfield, united kingdom": {
+      "city": "BEACONSFIELD",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1100000
+    },
+    "maldon, united kingdom": {
+      "city": "MALDON",
+      "region": "COLCHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 1100000
+    },
+    "northwood, united kingdom": {
+      "city": "NORTHWOOD",
+      "region": "HILLINGDON",
+      "country": "United Kingdom",
+      "medianSalePrice": 627500
+    },
+    "watlington, united kingdom": {
+      "city": "WATLINGTON",
+      "region": "SOUTH OXFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1050000
+    },
+    "dorking, united kingdom": {
+      "city": "DORKING",
+      "region": "GUILDFORD",
+      "country": "United Kingdom",
+      "medianSalePrice": 1025000
+    },
+    "windsor, united kingdom": {
+      "city": "WINDSOR",
+      "region": "BRACKNELL FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 1025000
+    },
+    "oxford, united kingdom": {
+      "city": "OXFORD",
+      "region": "CHERWELL",
+      "country": "United Kingdom",
+      "medianSalePrice": 1020000
+    },
+    "launceston, united kingdom": {
+      "city": "LAUNCESTON",
+      "region": "TORRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 1000000
+    },
+    "evesham, united kingdom": {
+      "city": "EVESHAM",
+      "region": "STRATFORD-ON-AVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 982500
+    },
+    "cardiff, united kingdom": {
+      "city": "CARDIFF",
+      "region": "CAERPHILLY",
+      "country": "United Kingdom",
+      "medianSalePrice": 975000
+    },
+    "stoke-on-trent, united kingdom": {
+      "city": "STOKE-ON-TRENT",
+      "region": "EAST STAFFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 975000
+    },
+    "richmond, united kingdom": {
+      "city": "RICHMOND",
+      "region": "RICHMOND UPON THAMES",
+      "country": "United Kingdom",
+      "medianSalePrice": 969000
+    },
+    "crewe, united kingdom": {
+      "city": "CREWE",
+      "region": "CHESHIRE WEST AND CHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 940000
+    },
+    "chalfont st giles, united kingdom": {
+      "city": "CHALFONT ST GILES",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 939400
+    },
+    "woking, united kingdom": {
+      "city": "WOKING",
+      "region": "GUILDFORD",
+      "country": "United Kingdom",
+      "medianSalePrice": 710000
+    },
+    "port isaac, united kingdom": {
+      "city": "PORT ISAAC",
+      "region": "CORNWALL",
+      "country": "United Kingdom",
+      "medianSalePrice": 925000
+    },
+    "barnet, united kingdom": {
+      "city": "BARNET",
+      "region": "ENFIELD",
+      "country": "United Kingdom",
+      "medianSalePrice": 921000
+    },
+    "sevenoaks, united kingdom": {
+      "city": "SEVENOAKS",
+      "region": "SEVENOAKS",
+      "country": "United Kingdom",
+      "medianSalePrice": 625000
+    },
+    "thames ditton, united kingdom": {
+      "city": "THAMES DITTON",
+      "region": "ELMBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 915000
+    },
+    "stourport-on-severn, united kingdom": {
+      "city": "STOURPORT-ON-SEVERN",
+      "region": "WYCHAVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 907500
+    },
+    "esher, united kingdom": {
+      "city": "ESHER",
+      "region": "ELMBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 902500
+    },
+    "sutton coldfield, united kingdom": {
+      "city": "SUTTON COLDFIELD",
+      "region": "LICHFIELD",
+      "country": "United Kingdom",
+      "medianSalePrice": 902500
+    },
+    "crediton, united kingdom": {
+      "city": "CREDITON",
+      "region": "NORTH DEVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 900000
+    },
+    "much hadham, united kingdom": {
+      "city": "MUCH HADHAM",
+      "region": "EAST HERTFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 895000
+    },
+    "cobham, united kingdom": {
+      "city": "COBHAM",
+      "region": "ELMBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 893500
+    },
+    "st neots, united kingdom": {
+      "city": "ST NEOTS",
+      "region": "SOUTH CAMBRIDGESHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 590000
+    },
+    "woodstock, united kingdom": {
+      "city": "WOODSTOCK",
+      "region": "WEST OXFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 880000
+    },
+    "teddington, united kingdom": {
+      "city": "TEDDINGTON",
+      "region": "RICHMOND UPON THAMES",
+      "country": "United Kingdom",
+      "medianSalePrice": 878750
+    },
+    "purley, united kingdom": {
+      "city": "PURLEY",
+      "region": "SUTTON",
+      "country": "United Kingdom",
+      "medianSalePrice": 875000
+    },
+    "winsford, united kingdom": {
+      "city": "WINSFORD",
+      "region": "CHESHIRE EAST",
+      "country": "United Kingdom",
+      "medianSalePrice": 875000
+    },
+    "seaview, united kingdom": {
+      "city": "SEAVIEW",
+      "region": "ISLE OF WIGHT",
+      "country": "United Kingdom",
+      "medianSalePrice": 870000
+    },
+    "billingshurst, united kingdom": {
+      "city": "BILLINGSHURST",
+      "region": "CHICHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 870000
+    },
+    "padstow, united kingdom": {
+      "city": "PADSTOW",
+      "region": "CORNWALL",
+      "country": "United Kingdom",
+      "medianSalePrice": 850000
+    },
+    "solihull, united kingdom": {
+      "city": "SOLIHULL",
+      "region": "STRATFORD-ON-AVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 850000
+    },
+    "tring, united kingdom": {
+      "city": "TRING",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 840000
+    },
+    "virginia water, united kingdom": {
+      "city": "VIRGINIA WATER",
+      "region": "RUNNYMEDE",
+      "country": "United Kingdom",
+      "medianSalePrice": 840000
+    },
+    "canterbury, united kingdom": {
+      "city": "CANTERBURY",
+      "region": "FOLKESTONE AND HYTHE",
+      "country": "United Kingdom",
+      "medianSalePrice": 830000
+    },
+    "kings langley, united kingdom": {
+      "city": "KINGS LANGLEY",
+      "region": "THREE RIVERS",
+      "country": "United Kingdom",
+      "medianSalePrice": 580000
+    },
+    "ingatestone, united kingdom": {
+      "city": "INGATESTONE",
+      "region": "BRENTWOOD",
+      "country": "United Kingdom",
+      "medianSalePrice": 537500
+    },
+    "hoddesdon, united kingdom": {
+      "city": "HODDESDON",
+      "region": "EPPING FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 820000
+    },
+    "rickmansworth, united kingdom": {
+      "city": "RICKMANSWORTH",
+      "region": "THREE RIVERS",
+      "country": "United Kingdom",
+      "medianSalePrice": 557500
+    },
+    "east molesey, united kingdom": {
+      "city": "EAST MOLESEY",
+      "region": "ELMBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 785000
+    },
+    "eastleigh, united kingdom": {
+      "city": "EASTLEIGH",
+      "region": "WINCHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 782500
+    },
+    "broadway, united kingdom": {
+      "city": "BROADWAY",
+      "region": "COTSWOLD",
+      "country": "United Kingdom",
+      "medianSalePrice": 780000
+    },
+    "crawley, united kingdom": {
+      "city": "CRAWLEY",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 700000
+    },
+    "amersham, united kingdom": {
+      "city": "AMERSHAM",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 775000
+    },
+    "henley-on-thames, united kingdom": {
+      "city": "HENLEY-ON-THAMES",
+      "region": "WOKINGHAM",
+      "country": "United Kingdom",
+      "medianSalePrice": 620000
+    },
+    "stratford-upon-avon, united kingdom": {
+      "city": "STRATFORD-UPON-AVON",
+      "region": "WYCHAVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 770000
+    },
+    "shepperton, united kingdom": {
+      "city": "SHEPPERTON",
+      "region": "SPELTHORNE",
+      "country": "United Kingdom",
+      "medianSalePrice": 542500
+    },
+    "haslemere, united kingdom": {
+      "city": "HASLEMERE",
+      "region": "CHICHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 760000
+    },
+    "farnham, united kingdom": {
+      "city": "FARNHAM",
+      "region": "WAVERLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 544000
+    },
+    "upminster, united kingdom": {
+      "city": "UPMINSTER",
+      "region": "HAVERING",
+      "country": "United Kingdom",
+      "medianSalePrice": 594000
+    },
+    "pinner, united kingdom": {
+      "city": "PINNER",
+      "region": "HARROW",
+      "country": "United Kingdom",
+      "medianSalePrice": 707500
+    },
+    "great missenden, united kingdom": {
+      "city": "GREAT MISSENDEN",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 752500
+    },
+    "markfield, united kingdom": {
+      "city": "MARKFIELD",
+      "region": "CHARNWOOD",
+      "country": "United Kingdom",
+      "medianSalePrice": 750000
+    },
+    "market harborough, united kingdom": {
+      "city": "MARKET HARBOROUGH",
+      "region": "NORTH NORTHAMPTONSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 700500
+    },
+    "potters bar, united kingdom": {
+      "city": "POTTERS BAR",
+      "region": "HERTSMERE",
+      "country": "United Kingdom",
+      "medianSalePrice": 545000
+    },
+    "ashbourne, united kingdom": {
+      "city": "ASHBOURNE",
+      "region": "STAFFORDSHIRE MOORLANDS",
+      "country": "United Kingdom",
+      "medianSalePrice": 605000
+    },
+    "ashtead, united kingdom": {
+      "city": "ASHTEAD",
+      "region": "MOLE VALLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 744250
+    },
+    "caerphilly, united kingdom": {
+      "city": "CAERPHILLY",
+      "region": "CARDIFF",
+      "country": "United Kingdom",
+      "medianSalePrice": 743750
+    },
+    "hindhead, united kingdom": {
+      "city": "HINDHEAD",
+      "region": "WAVERLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 732500
+    },
+    "kidderminster, united kingdom": {
+      "city": "KIDDERMINSTER",
+      "region": "MALVERN HILLS",
+      "country": "United Kingdom",
+      "medianSalePrice": 735000
+    },
+    "reading, united kingdom": {
+      "city": "READING",
+      "region": "SOUTH OXFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 640000
+    },
+    "wokingham, united kingdom": {
+      "city": "WOKINGHAM",
+      "region": "BRACKNELL FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 734000
+    },
+    "keston, united kingdom": {
+      "city": "KESTON",
+      "region": "BROMLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 730000
+    },
+    "hereford, united kingdom": {
+      "city": "HEREFORD",
+      "region": "POWYS",
+      "country": "United Kingdom",
+      "medianSalePrice": 725000
+    },
+    "woodford green, united kingdom": {
+      "city": "WOODFORD GREEN",
+      "region": "REDBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 557500
+    },
+    "edenbridge, united kingdom": {
+      "city": "EDENBRIDGE",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 712500
+    },
+    "east grinstead, united kingdom": {
+      "city": "EAST GRINSTEAD",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 712500
+    },
+    "milton keynes, united kingdom": {
+      "city": "MILTON KEYNES",
+      "region": "CENTRAL BEDFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 712500
+    },
+    "gateshead, united kingdom": {
+      "city": "GATESHEAD",
+      "region": "SUNDERLAND",
+      "country": "United Kingdom",
+      "medianSalePrice": 710000
+    },
+    "kingston upon thames, united kingdom": {
+      "city": "KINGSTON UPON THAMES",
+      "region": "KINGSTON UPON THAMES",
+      "country": "United Kingdom",
+      "medianSalePrice": 705762
+    },
+    "twickenham, united kingdom": {
+      "city": "TWICKENHAM",
+      "region": "RICHMOND UPON THAMES",
+      "country": "United Kingdom",
+      "medianSalePrice": 700000
+    },
+    "wadhurst, united kingdom": {
+      "city": "WADHURST",
+      "region": "WEALDEN",
+      "country": "United Kingdom",
+      "medianSalePrice": 560000
+    },
+    "riding mill, united kingdom": {
+      "city": "RIDING MILL",
+      "region": "NORTHUMBERLAND",
+      "country": "United Kingdom",
+      "medianSalePrice": 700000
+    },
+    "wells-next-the-sea, united kingdom": {
+      "city": "WELLS-NEXT-THE-SEA",
+      "region": "NORTH NORFOLK",
+      "country": "United Kingdom",
+      "medianSalePrice": 700000
+    },
+    "chorley, united kingdom": {
+      "city": "CHORLEY",
+      "region": "WEST LANCASHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 700000
+    },
+    "worcester, united kingdom": {
+      "city": "WORCESTER",
+      "region": "HEREFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 690000
+    },
+    "haywards heath, united kingdom": {
+      "city": "HAYWARDS HEATH",
+      "region": "MID SUSSEX",
+      "country": "United Kingdom",
+      "medianSalePrice": 544000
+    },
+    "witham, united kingdom": {
+      "city": "WITHAM",
+      "region": "MALDON",
+      "country": "United Kingdom",
+      "medianSalePrice": 685000
+    },
+    "worcester park, united kingdom": {
+      "city": "WORCESTER PARK",
+      "region": "KINGSTON UPON THAMES",
+      "country": "United Kingdom",
+      "medianSalePrice": 605000
+    },
+    "hassocks, united kingdom": {
+      "city": "HASSOCKS",
+      "region": "MID SUSSEX",
+      "country": "United Kingdom",
+      "medianSalePrice": 545000
+    },
+    "ringwood, united kingdom": {
+      "city": "RINGWOOD",
+      "region": "DORSET",
+      "country": "United Kingdom",
+      "medianSalePrice": 680000
+    },
+    "staines-upon-thames, united kingdom": {
+      "city": "STAINES-UPON-THAMES",
+      "region": "WINDSOR AND MAIDENHEAD",
+      "country": "United Kingdom",
+      "medianSalePrice": 680000
+    },
+    "dunstable, united kingdom": {
+      "city": "DUNSTABLE",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 680000
+    },
+    "llanwrda, united kingdom": {
+      "city": "LLANWRDA",
+      "region": "CARMARTHENSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 675000
+    },
+    "new malden, united kingdom": {
+      "city": "NEW MALDEN",
+      "region": "MERTON",
+      "country": "United Kingdom",
+      "medianSalePrice": 577500
+    },
+    "hemel hempstead, united kingdom": {
+      "city": "HEMEL HEMPSTEAD",
+      "region": "ST ALBANS",
+      "country": "United Kingdom",
+      "medianSalePrice": 674500
+    },
+    "maidstone, united kingdom": {
+      "city": "MAIDSTONE",
+      "region": "TONBRIDGE AND MALLING",
+      "country": "United Kingdom",
+      "medianSalePrice": 670000
+    },
+    "lyme regis, united kingdom": {
+      "city": "LYME REGIS",
+      "region": "EAST DEVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 670000
+    },
+    "northwich, united kingdom": {
+      "city": "NORTHWICH",
+      "region": "CHESHIRE EAST",
+      "country": "United Kingdom",
+      "medianSalePrice": 665000
+    },
+    "nottingham, united kingdom": {
+      "city": "NOTTINGHAM",
+      "region": "NEWARK AND SHERWOOD",
+      "country": "United Kingdom",
+      "medianSalePrice": 665000
+    },
+    "beaworthy, united kingdom": {
+      "city": "BEAWORTHY",
+      "region": "TORRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 662500
+    },
+    "hartfield, united kingdom": {
+      "city": "HARTFIELD",
+      "region": "WEALDEN",
+      "country": "United Kingdom",
+      "medianSalePrice": 660000
+    },
+    "harlow, united kingdom": {
+      "city": "HARLOW",
+      "region": "EPPING FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 659995
+    },
+    "windlesham, united kingdom": {
+      "city": "WINDLESHAM",
+      "region": "SURREY HEATH",
+      "country": "United Kingdom",
+      "medianSalePrice": 655000
+    },
+    "west wickham, united kingdom": {
+      "city": "WEST WICKHAM",
+      "region": "BROMLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 652500
+    },
+    "coulsdon, united kingdom": {
+      "city": "COULSDON",
+      "region": "SUTTON",
+      "country": "United Kingdom",
+      "medianSalePrice": 547500
+    },
+    "liss, united kingdom": {
+      "city": "LISS",
+      "region": "EAST HAMPSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 541250
+    },
+    "rowland's castle, united kingdom": {
+      "city": "ROWLAND'S CASTLE",
+      "region": "EAST HAMPSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 642500
+    },
+    "wedmore, united kingdom": {
+      "city": "WEDMORE",
+      "region": "SOMERSET",
+      "country": "United Kingdom",
+      "medianSalePrice": 640000
+    },
+    "redditch, united kingdom": {
+      "city": "REDDITCH",
+      "region": "WYCHAVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 635000
+    },
+    "widnes, united kingdom": {
+      "city": "WIDNES",
+      "region": "KNOWSLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 628250
+    },
+    "chigwell, united kingdom": {
+      "city": "CHIGWELL",
+      "region": "EPPING FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 625000
+    },
+    "slough, united kingdom": {
+      "city": "SLOUGH",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 600000
+    },
+    "harpenden, united kingdom": {
+      "city": "HARPENDEN",
+      "region": "ST ALBANS",
+      "country": "United Kingdom",
+      "medianSalePrice": 625000
+    },
+    "cranleigh, united kingdom": {
+      "city": "CRANLEIGH",
+      "region": "WAVERLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 625000
+    },
+    "bromsgrove, united kingdom": {
+      "city": "BROMSGROVE",
+      "region": "WYCHAVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 615000
+    },
+    "radlett, united kingdom": {
+      "city": "RADLETT",
+      "region": "HERTSMERE",
+      "country": "United Kingdom",
+      "medianSalePrice": 615000
+    },
+    "chipping campden, united kingdom": {
+      "city": "CHIPPING CAMPDEN",
+      "region": "COTSWOLD",
+      "country": "United Kingdom",
+      "medianSalePrice": 615000
+    },
+    "chislehurst, united kingdom": {
+      "city": "CHISLEHURST",
+      "region": "BROMLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 605000
+    },
+    "epsom, united kingdom": {
+      "city": "EPSOM",
+      "region": "MOLE VALLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 562500
+    },
+    "hounslow, united kingdom": {
+      "city": "HOUNSLOW",
+      "region": "RICHMOND UPON THAMES",
+      "country": "United Kingdom",
+      "medianSalePrice": 600000
+    },
+    "chelmsford, united kingdom": {
+      "city": "CHELMSFORD",
+      "region": "BRAINTREE",
+      "country": "United Kingdom",
+      "medianSalePrice": 599995
+    },
+    "lewes, united kingdom": {
+      "city": "LEWES",
+      "region": "WEALDEN",
+      "country": "United Kingdom",
+      "medianSalePrice": 595000
+    },
+    "malvern, united kingdom": {
+      "city": "MALVERN",
+      "region": "HEREFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 595000
+    },
+    "broxbourne, united kingdom": {
+      "city": "BROXBOURNE",
+      "region": "EPPING FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 595000
+    },
+    "stanmore, united kingdom": {
+      "city": "STANMORE",
+      "region": "HARROW",
+      "country": "United Kingdom",
+      "medianSalePrice": 590000
+    },
+    "redhill, united kingdom": {
+      "city": "REDHILL",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 587500
+    },
+    "bures, united kingdom": {
+      "city": "BURES",
+      "region": "BABERGH",
+      "country": "United Kingdom",
+      "medianSalePrice": 587000
+    },
+    "betchworth, united kingdom": {
+      "city": "BETCHWORTH",
+      "region": "MOLE VALLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 584724
+    },
+    "iver, united kingdom": {
+      "city": "IVER",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 583250
+    },
+    "romford, united kingdom": {
+      "city": "ROMFORD",
+      "region": "EPPING FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 582500
+    },
+    "lightwater, united kingdom": {
+      "city": "LIGHTWATER",
+      "region": "SURREY HEATH",
+      "country": "United Kingdom",
+      "medianSalePrice": 580000
+    },
+    "lechlade, united kingdom": {
+      "city": "LECHLADE",
+      "region": "COTSWOLD",
+      "country": "United Kingdom",
+      "medianSalePrice": 580000
+    },
+    "knebworth, united kingdom": {
+      "city": "KNEBWORTH",
+      "region": "NORTH HERTFORDSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 577500
+    },
+    "liphook, united kingdom": {
+      "city": "LIPHOOK",
+      "region": "EAST HAMPSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 577500
+    },
+    "woolacombe, united kingdom": {
+      "city": "WOOLACOMBE",
+      "region": "NORTH DEVON",
+      "country": "United Kingdom",
+      "medianSalePrice": 577000
+    },
+    "godalming, united kingdom": {
+      "city": "GODALMING",
+      "region": "WAVERLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 575000
+    },
+    "maidenhead, united kingdom": {
+      "city": "MAIDENHEAD",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 575000
+    },
+    "leigh-on-sea, united kingdom": {
+      "city": "LEIGH-ON-SEA",
+      "region": "CASTLE POINT",
+      "country": "United Kingdom",
+      "medianSalePrice": 575000
+    },
+    "newbury, united kingdom": {
+      "city": "NEWBURY",
+      "region": "BASINGSTOKE AND DEANE",
+      "country": "United Kingdom",
+      "medianSalePrice": 575000
+    },
+    "edgware, united kingdom": {
+      "city": "EDGWARE",
+      "region": "BRENT",
+      "country": "United Kingdom",
+      "medianSalePrice": 572000
+    },
+    "winchester, united kingdom": {
+      "city": "WINCHESTER",
+      "region": "WINCHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 570000
+    },
+    "bushey, united kingdom": {
+      "city": "BUSHEY",
+      "region": "HERTSMERE",
+      "country": "United Kingdom",
+      "medianSalePrice": 570000
+    },
+    "longfield, united kingdom": {
+      "city": "LONGFIELD",
+      "region": "DARTFORD",
+      "country": "United Kingdom",
+      "medianSalePrice": 567500
+    },
+    "marazion, united kingdom": {
+      "city": "MARAZION",
+      "region": "CORNWALL",
+      "country": "United Kingdom",
+      "medianSalePrice": 565000
+    },
+    "warrington, united kingdom": {
+      "city": "WARRINGTON",
+      "region": "CHESHIRE WEST AND CHESTER",
+      "country": "United Kingdom",
+      "medianSalePrice": 565000
+    },
+    "oxted, united kingdom": {
+      "city": "OXTED",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 563500
+    },
+    "epping, united kingdom": {
+      "city": "EPPING",
+      "region": "EPPING FOREST",
+      "country": "United Kingdom",
+      "medianSalePrice": 562500
+    },
+    "bicester, united kingdom": {
+      "city": "BICESTER",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 560000
+    },
+    "walton-on-thames, united kingdom": {
+      "city": "WALTON-ON-THAMES",
+      "region": "ELMBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 559620
+    },
+    "uxbridge, united kingdom": {
+      "city": "UXBRIDGE",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 557500
+    },
+    "ambleside, united kingdom": {
+      "city": "AMBLESIDE",
+      "region": "WESTMORLAND AND FURNESS",
+      "country": "United Kingdom",
+      "medianSalePrice": 555000
+    },
+    "bath, united kingdom": {
+      "city": "BATH",
+      "region": "SOMERSET",
+      "country": "United Kingdom",
+      "medianSalePrice": 552500
+    },
+    "west malling, united kingdom": {
+      "city": "WEST MALLING",
+      "region": "TONBRIDGE AND MALLING",
+      "country": "United Kingdom",
+      "medianSalePrice": 552500
+    },
+    "steyning, united kingdom": {
+      "city": "STEYNING",
+      "region": "HORSHAM",
+      "country": "United Kingdom",
+      "medianSalePrice": 550000
+    },
+    "buckhurst hill, united kingdom": {
+      "city": "BUCKHURST HILL",
+      "region": "REDBRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 550000
+    },
+    "wembley, united kingdom": {
+      "city": "WEMBLEY",
+      "region": "BRENT",
+      "country": "United Kingdom",
+      "medianSalePrice": 550000
+    },
+    "beckenham, united kingdom": {
+      "city": "BECKENHAM",
+      "region": "BROMLEY",
+      "country": "United Kingdom",
+      "medianSalePrice": 550000
+    },
+    "marlow, united kingdom": {
+      "city": "MARLOW",
+      "region": "BUCKINGHAMSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 550000
+    },
+    "whyteleafe, united kingdom": {
+      "city": "WHYTELEAFE",
+      "region": "CROYDON",
+      "country": "United Kingdom",
+      "medianSalePrice": 548280
+    },
+    "st albans, united kingdom": {
+      "city": "ST ALBANS",
+      "region": "ST ALBANS",
+      "country": "United Kingdom",
+      "medianSalePrice": 546500
+    },
+    "caterham, united kingdom": {
+      "city": "CATERHAM",
+      "region": "CROYDON",
+      "country": "United Kingdom",
+      "medianSalePrice": 545000
+    },
+    "battle, united kingdom": {
+      "city": "BATTLE",
+      "region": "WEALDEN",
+      "country": "United Kingdom",
+      "medianSalePrice": 545000
+    },
+    "beccles, united kingdom": {
+      "city": "BECCLES",
+      "region": "SOUTH NORFOLK",
+      "country": "United Kingdom",
+      "medianSalePrice": 545000
+    },
+    "whitchurch, united kingdom": {
+      "city": "WHITCHURCH",
+      "region": "CHESHIRE EAST",
+      "country": "United Kingdom",
+      "medianSalePrice": 543750
+    },
+    "isleworth, united kingdom": {
+      "city": "ISLEWORTH",
+      "region": "HOUNSLOW",
+      "country": "United Kingdom",
+      "medianSalePrice": 543750
+    },
+    "gloucester, united kingdom": {
+      "city": "GLOUCESTER",
+      "region": "FOREST OF DEAN",
+      "country": "United Kingdom",
+      "medianSalePrice": 542750
+    },
+    "westerham, united kingdom": {
+      "city": "WESTERHAM",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 542500
+    },
+    "lingfield, united kingdom": {
+      "city": "LINGFIELD",
+      "region": "TANDRIDGE",
+      "country": "United Kingdom",
+      "medianSalePrice": 542500
+    },
+    "sudbury, united kingdom": {
+      "city": "SUDBURY",
+      "region": "BRAINTREE",
+      "country": "United Kingdom",
+      "medianSalePrice": 541500
+    },
+    "llanybydder, united kingdom": {
+      "city": "LLANYBYDDER",
+      "region": "CARMARTHENSHIRE",
+      "country": "United Kingdom",
+      "medianSalePrice": 540000
+    },
+    "berkhamsted, united kingdom": {
+      "city": "BERKHAMSTED",
+      "region": "DACORUM",
+      "country": "United Kingdom",
+      "medianSalePrice": 540000
+    },
+    "southall, united kingdom": {
+      "city": "SOUTHALL",
+      "region": "HOUNSLOW",
+      "country": "United Kingdom",
+      "medianSalePrice": 540000
+    }
+  },
+  "trainingSource": "NYC rolling sales with UK market summary enrichment"
+}

@@ -1,0 +1,6 @@
+{
+  "rows": 22002,
+  "mae": 1613745.38,
+  "r2": 0.4139,
+  "modelPath": "land_value_model.onnx"
+}

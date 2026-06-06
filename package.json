@@ -1,0 +1,17 @@
+{
+  "name": "global-land-valuation-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Advanced full-stack land valuation project with a global-ready prediction workflow",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "train:model": ".\\backend\\.venv311\\Scripts\\python backend\\ml\\train_land_model.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
